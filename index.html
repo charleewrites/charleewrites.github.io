@@ -3,139 +3,156 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Charlee Stockden | Independent researcher and writer</title>
-<meta name="description" content="Charlee Stockden is an independent researcher, investigative thinker, advocate and writer in Perth, Western Australia, working on institutional accountability, justice, evidence and systemic harm.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<title>Charlee Stockden | Writer and advocate</title>
+<meta name="description" content="Portfolio of Charlee Stockden, writer and advocate in Perth: submissions, consultation design, evidence review and published writing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--paper:#fff;--muted:#5f5e5a;--line:#e3e1da;--wash:#f4f3ef;--serif:'Source Serif 4',Georgia,serif;--sans:'Inter',system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-text-size-adjust:100%}
+a{color:var(--ink)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header.hero{background:var(--ink);color:#fff;padding:64px 0 56px}
+.hero .eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#b4b2a9;margin:0 0 14px}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,8vw,72px);line-height:1.05;margin:0 0 18px;letter-spacing:-.01em}
+.hero .lede{font-size:clamp(17px,2.4vw,20px);color:#d3d1c7;max-width:640px;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:11px 18px;border-radius:8px;font-size:15px;text-decoration:none}
+.btn.solid{background:#fff;color:var(--ink)}.btn.ghost{border:1px solid #5f5e5a;color:#fff}
+.about{padding:48px 0 8px}
+.about p{font-family:var(--serif);font-size:clamp(19px,2.6vw,23px);line-height:1.55;max-width:760px;margin:0 0 16px}
+.about p.small{font-family:var(--sans);font-size:15px;color:var(--muted)}
+.track{padding:28px 0 40px}
+.label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+.track ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.track li{display:grid;grid-template-columns:1fr;gap:2px;padding:14px 0;border-bottom:1px solid var(--line)}
+.track li strong{font-weight:600}.track li span{color:var(--muted)}
+@media(min-width:760px){.track li{grid-template-columns:240px 1fr;gap:24px}}
+#work{background:var(--wash);padding:48px 0 64px}
+.group{margin-bottom:40px}.group:last-child{margin-bottom:0}
+.group h2{font-family:var(--serif);font-weight:500;font-size:28px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.kicker{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.dot{padding:0 4px}
+.card h3{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.3;margin:0 0 14px}
+.card blockquote{margin:0 0 14px;padding:0 0 0 14px;border-left:2px solid var(--ink);font-family:var(--serif);font-size:17px;line-height:1.5}
+.card .meta{font-size:14px;color:var(--muted);margin:0 0 18px}
+.read{margin-top:auto;font-size:15px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--ink);align-self:flex-start;padding-bottom:2px}
+footer{background:var(--ink);color:#d3d1c7;padding:44px 0}
+footer h2{font-family:var(--serif);font-weight:500;color:#fff;font-size:28px;margin:0 0 12px}
+footer a{color:#fff}footer p{margin:6px 0}
+.piece{display:block;max-width:760px;margin:0 auto;padding:40px 22px 64px}
+.piece h1{font-family:var(--serif);font-weight:500;font-size:clamp(28px,5vw,40px);line-height:1.2;margin:0 0 28px}
+.back{display:inline-block;font-size:15px;text-decoration:none;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.back.bottom{margin:40px 0 0}
+.prose{font-family:var(--serif);font-size:18px;line-height:1.7}
+.prose h2{font-family:var(--sans);font-size:20px;font-weight:600;margin:40px 0 12px}
+.prose h3{font-family:var(--sans);font-size:17px;font-weight:600;margin:28px 0 8px}
+.prose blockquote{margin:20px 0;padding-left:18px;border-left:2px solid var(--ink)}
+.prose hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+.prose table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:15px;line-height:1.5;margin:20px 0;display:block;overflow-x:auto}
+.prose th,.prose td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.prose th{background:var(--wash);font-weight:600}
+.prose li{margin:4px 0}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<div class="top"><div class="wrap"><div class="bar">
-<a class="name" href="/">Charlee Stockden</a>
-<nav aria-label="Main"><a href="/#selected">Selected work</a><a href="/#writing">Writing</a><a href="/resume/">Resume</a><a href="/#contact">Contact</a></nav>
-</div></div></div>
-<main id="main">
+
+<div class="home">
 <header class="hero"><div class="wrap">
+<p class="eyebrow">Writer and advocate &middot; Perth, Western Australia</p>
 <h1>Charlee Stockden</h1>
-<p class="role">Researcher and writer &middot; Perth, Western Australia</p>
-<p class="lede">I am an independent researcher, investigative thinker, advocate and writer. I examine what happens when people and institutions fail to meet their responsibilities, how those failures are explained or concealed, and what closer examination of the evidence can establish.</p>
-<p class="more">My work involves questioning accepted narratives, reading complex material against itself, and finding the inconsistencies and omissions that others have accepted. I want to understand not only what went wrong, but why, how responsibility was exercised or avoided, and what needs to change. I write about what I find in analysis, open letters, submissions and creative nonfiction.</p>
-<div class="actions">
-<a class="btn solid" href="#selected">Read the work</a>
-<a class="btn" href="/resume/">Resume</a>
-<a class="btn" href="/charlee-stockden-portfolio.pdf" download>Download the full portfolio</a>
-</div>
+<p class="lede">Submissions, consultation design and writing that bring lived experience into law reform.</p>
+<div class="btns"><a class="btn solid" href="#work">View my work</a><a class="btn ghost" href="#contact">Contact</a></div>
 </div></header>
-
-<section class="block" id="selected"><div class="wrap">
-<div class="sechead"><h2>Selected work</h2><p>Three pieces that show how I work: what I found, and how I found it.</p></div>
-<article class="feature">
-<div><p class="label"><b>Evidence analysis</b> &middot; Independent</p><h3><a href="/medico/">Critique of an independent medical examination</a></h3></div>
-<div>
-<p class="finding">The report said there was no objective evidence of carbon monoxide exposure. The same report recorded a hospital diagnosis of carbon monoxide poisoning, a blood gas reading and six sessions of hyperbaric oxygen therapy.</p>
-</div>
-<div style="grid-column:1/-1;max-width:760px">
-<p class="work">I read the report against its own records. The critique sets out each point where the doctor's conclusions departed from the evidence the report itself cited, explains why a normal MRI and a normal bedside examination could not carry the weight placed on them, and identifies the specialist expertise a further opinion would need.</p>
-<p class="meta">Written for a claimant's lawyer in a workers' compensation matter.</p>
-<a class="read" href="/medico/">Read the full piece</a>
-</div>
-</article>
-<article class="feature">
-<div><p class="label"><b>Submission</b> &middot; Written as an individual</p><h3><a href="/nsw-individual/">Individual submission to the NSW statutory review of the 2024 ADVO and SDAPO reforms</a></h3></div>
-<div>
-<p class="finding">If 100 protected people record 100 breaches, the orders look respected. If the real number is 1,000, the same figures say something very different.</p>
-</div>
-<div style="grid-column:1/-1;max-width:760px">
-<p class="work">The review asked whether the aggravated breach offences still work. I examined what the official figures can and cannot show when most breaches are never reported, tested that against national reporting data, and asked the review how the law can respond to a pattern of breaches that a victim could not report in full.</p>
-<p class="meta">Written for the NSW Department of Communities and Justice, 2026.</p>
-<a class="read" href="/nsw-individual/">Read the full piece</a>
-</div>
-</article>
-<article class="feature">
-<div><p class="label"><b>Open letter</b> &middot; First published on LinkedIn</p><h3><a href="/commissioner/">Dear Police Commissioner. Service Review: Next Time, Could I Call You?</a></h3></div>
-<div>
-<p class="finding">&ldquo;The new legislation is inspiring. It is progressive. It is not instructive.&rdquo;</p>
-</div>
-<div style="grid-column:1/-1;max-width:760px">
-<p class="work">WA's law is clear that police, not victims, decide whether to lay charges. On the night it was tested, the attending officer still described it as the victim's choice. The letter sets what the State says about its legislation beside what happened at the door.</p>
-<p class="meta">On WA's family violence legislation and the night it was tested.</p>
-<a class="read" href="/commissioner/">Read the full piece</a>
-</div>
-</article>
-
+<section class="about"><div class="wrap">
+<p>I am a writer and advocate based in Perth. As Advocacy &amp; Policy Director at Domestic Violence Advocacy Australia (DVAA), I lead submissions to government consultations and design the community surveys that inform them. My work brings the knowledge of people with lived experience into law reform. I also write opinion pieces and creative nonfiction on justice and the systems that shape people&rsquo;s lives.</p>
+<p class="small">The work below is complete and unedited for this site, apart from the removal of identifying details. Each piece was written for a real decision-maker and a real outcome.</p>
 </div></section>
-
-<section class="block" id="how"><div class="wrap">
-<div class="sechead"><h2>How I work</h2><p>Research, analysis and writing, used together.</p></div>
-<div class="how">
-<div><h3>I go to the source</h3><p>A report, a press release or a set of figures is a claim about the evidence. I read the evidence as well, and I check whether the claim holds.</p></div>
-<div><h3>I look for where the account breaks</h3><p>A report that contradicts its own records. A law that the response on the night does not follow. Figures that only count what gets reported. That is usually where the real question is.</p></div>
-<div><h3>I write so it can be tested</h3><p>I set out my reasoning so a reader can follow it and check it. Lived experience informs how I understand systemic failure. It is where many of my questions start, and the analysis is my contribution.</p></div>
-</div>
+<section class="track"><div class="wrap">
+<p class="label">Track record</p>
+<ul><li><strong>Advocacy &amp; Policy Director</strong><span>Domestic Violence Advocacy Australia, October 2026 to present</span></li>
+<li><strong>Policy and Submissions Lead</strong><span>Domestic Violence Advocacy Australia, July 2026 to present</span></li>
+<li><strong>Lead author</strong><span>DVAA submission to the NSW statutory review of the 2024 ADVO and SDAPO reforms, 2026</span></li>
+<li><strong>Co-author</strong><span>DVAA submission to the Second Action Plan to End Violence against Women and Children, 2026</span></li>
+<li><strong>Submission accepted</strong><span>House of Representatives Standing Committee on Social Policy and Legal Affairs, 2026 (confidential)</span></li>
+<li><strong>Independent advocacy</strong><span>Since 2020: complaints to government agencies, review of medico-legal evidence and preparation of tribunal material</span></li></ul>
 </div></section>
-
-<section class="block" id="analysis"><div class="wrap">
-<div class="sechead"><h2>Investigation and analysis</h2><p>Independent work, done because someone needed it.</p></div>
-<div class="pieces"><article class="piece-row">
-<p class="label"><b>Intervention strategy</b> &middot; Independent</p>
-<h3><a href="/guide/">Urgent protective intervention guide: suspected elder financial abuse</a></h3>
-<blockquote>&ldquo;The immediate concern was not to prove every allegation at the first step.&rdquo;</blockquote>
-<p class="meta">An action plan and letter suite to pause the sale of an older person's home while a disputed Enduring Power of Attorney was reviewed.</p>
-<a class="read" href="/guide/">Read in full</a>
-</article></div>
-</div></section>
-
-<section class="block" id="writing"><div class="wrap">
-<div class="sechead"><h2>Writing</h2><p>Open letters, opinion and creative nonfiction. Dear Police Commissioner is under Selected work.</p></div>
-<div class="pieces"><article class="piece-row">
-<p class="label"><b>Creative nonfiction</b> &middot; First published on LinkedIn</p>
-<h3><a href="/neighbour/">Dear Neighbour: Tell me when to call</a></h3>
-<blockquote>&ldquo;The longer the word, the shorter his fuse, the greater the risk.&rdquo;</blockquote>
-<p class="meta">A letter through a shared brick wall.</p>
-<a class="read" href="/neighbour/">Read in full</a>
-</article><article class="piece-row">
-<p class="label"><b>Opinion</b> &middot; First published on LinkedIn</p>
-<h3><a href="/unit18/">The Most Expensive Education in Western Australia (And Why You’re Paying For It)</a></h3>
-<blockquote>&ldquo;Asking a prison guard to fix a traumatised child is like asking a waiter to perform a tracheotomy with a steak knife.&rdquo;</blockquote>
-<p class="meta">On children held in Unit 18 at Casuarina Prison.</p>
-<a class="read" href="/unit18/">Read in full</a>
-</article></div>
-</div></section>
-
-<section class="block" id="advocacy"><div class="wrap">
-<div class="sechead"><h2>Advocacy and systems change</h2><p>As Advocacy &amp; Policy Director at Domestic Violence Advocacy Australia (DVAA).</p></div>
-<div class="pieces"><article class="piece-row">
-<p class="label"><b>Submission</b> &middot; Lead author, for Domestic Violence Advocacy Australia</p>
-<h3><a href="/nsw/">Submission to the NSW statutory review of the 2024 ADVO and SDAPO reforms</a></h3>
+<main id="work"><div class="wrap">
+<section class="group"><h2>Submissions</h2><div class="grid"><article class="card">
+<p class="kicker">Submission <span class="dot">&middot;</span> Lead author, for DVAA</p>
+<h3>Submission to the NSW statutory review of the 2024 ADVO and SDAPO reforms</h3>
 <blockquote>&ldquo;There is a gap between the protection the law provides and the protection it delivers.&rdquo;</blockquote>
-<p class="meta">Lodged with the NSW Department of Communities and Justice, 2026.</p>
-<a class="read" href="/nsw/">Read in full</a>
-</article><article class="piece-row">
-<p class="label"><b>Submission</b> &middot; Co-author, for Domestic Violence Advocacy Australia</p>
-<h3><a href="https://domesticviolenceadvocacyaustralia.org/wp-content/uploads/2026/09/DVAA-Submission-into-the-action-plan-to-End-Violence-1.pdf" rel="noopener">Submission to the Second Action Plan to End Violence against Women and Children</a></h3>
+<p class="meta">Lodged with the NSW Department of Communities and Justice, 2026</p>
+<a class="read" href="/nsw/">Read in full <span aria-hidden="true">&rarr;</span></a>
+</article>
+<article class="card">
+<p class="kicker">Submission <span class="dot">&middot;</span> Co-author, for DVAA</p>
+<h3>Submission to the Second Action Plan to End Violence against Women and Children</h3>
 <blockquote>&ldquo;An idea cannot receive support without evidence, but it cannot produce evidence without support.&rdquo;</blockquote>
 <p class="meta">Department of Social Services consultation, July 2026. My sections: the Introduction, Recommendation 2, and Discussion Parts A and B.</p>
-<a class="read" href="https://domesticviolenceadvocacyaustralia.org/wp-content/uploads/2026/09/DVAA-Submission-into-the-action-plan-to-End-Violence-1.pdf" rel="noopener">Read in full (PDF)</a>
-</article><article class="piece-row">
-<p class="label"><b>Consultation design</b> &middot; Designed for Domestic Violence Advocacy Australia</p>
-<h3><a href="/survey/">Lived experience survey: domestic violence orders and breaches</a></h3>
+<a class="read" href="https://domesticviolenceadvocacyaustralia.org/wp-content/uploads/2026/09/DVAA-Submission-into-the-action-plan-to-End-Violence-1.pdf" target="_blank" rel="noopener">Read in full (PDF) <span aria-hidden="true">&rarr;</span></a>
+</article></div></section>
+<section class="group"><h2>Consultation design</h2><div class="grid"><article class="card">
+<p class="kicker">Survey design <span class="dot">&middot;</span> Prepared for DVAA</p>
+<h3>Lived experience survey: domestic violence orders and breaches</h3>
 <blockquote>&ldquo;Are you safe to read and respond to this questionnaire?&rdquo;</blockquote>
 <p class="meta">A national survey with a safety check, an age check, support routing and plain-language terms for every state.</p>
-<a class="read" href="/survey/">Read in full</a>
-</article></div>
-<p class="note">The work on this site is complete and unedited, apart from the removal of identifying details. Where a piece was written with others, my part in it is stated.</p>
-</div></section>
-<span id="work"></span>
-</main>
-<section class="contact" id="contact"><div class="wrap">
-<h2>Work with me</h2>
-<p>I am open to research, investigative, accountability and writing work, including commissions and collaborations.</p>
-<div class="links">
+<a class="read" href="/survey/">Read in full <span aria-hidden="true">&rarr;</span></a>
+</article></div></section>
+<section class="group"><h2>Advocacy and analysis</h2><div class="grid"><article class="card">
+<p class="kicker">Submission <span class="dot">&middot;</span> Independent advocacy</p>
+<h3>Individual submission to the NSW statutory review of the 2024 ADVO and SDAPO reforms</h3>
+<blockquote>&ldquo;A report of stalking should be treated as credible information about risk, and not as a reaction to a victim&rsquo;s history.&rdquo;</blockquote>
+<p class="meta">Written as an individual for the NSW Department of Communities and Justice, 2026</p>
+<a class="read" href="/nsw-individual/">Read in full <span aria-hidden="true">&rarr;</span></a>
+</article>
+<article class="card">
+<p class="kicker">Evidence review <span class="dot">&middot;</span> Independent advocacy</p>
+<h3>Critique of an independent medical examination</h3>
+<blockquote>&ldquo;The difficulty with this report is not merely that it reaches an unfavourable opinion.&rdquo;</blockquote>
+<p class="meta">Written for a claimant’s lawyer in a workers’ compensation matter. De-identified.</p>
+<a class="read" href="/medico/">Read in full <span aria-hidden="true">&rarr;</span></a>
+</article>
+<article class="card">
+<p class="kicker">Intervention guide <span class="dot">&middot;</span> Independent advocacy</p>
+<h3>Urgent protective intervention guide: suspected elder financial abuse</h3>
+<blockquote>&ldquo;The immediate concern was not to prove every allegation at the first step.&rdquo;</blockquote>
+<p class="meta">An action plan and letter suite to pause the sale of an older person’s home while a disputed Enduring Power of Attorney was reviewed. De-identified.</p>
+<a class="read" href="/guide/">Read in full <span aria-hidden="true">&rarr;</span></a>
+</article></div></section>
+<section class="group"><h2>Writing</h2><div class="grid"><article class="card">
+<p class="kicker">Creative nonfiction <span class="dot">&middot;</span> First published on LinkedIn</p>
+<h3>Dear Neighbour: Tell me when to call</h3>
+<blockquote>&ldquo;The longer the word, the shorter his fuse, the greater the risk.&rdquo;</blockquote>
+<p class="meta">A letter through a shared brick wall.</p>
+<a class="read" href="/neighbour/">Read in full <span aria-hidden="true">&rarr;</span></a>
+</article>
+<article class="card">
+<p class="kicker">Open letter <span class="dot">&middot;</span> First published on LinkedIn</p>
+<h3>Dear Police Commissioner. Service Review: Next Time, Could I Call You?</h3>
+<blockquote>&ldquo;The new legislation is inspiring. It is progressive. It is not instructive.&rdquo;</blockquote>
+<p class="meta">On WA’s family violence legislation and the night it was tested.</p>
+<a class="read" href="/commissioner/">Read in full <span aria-hidden="true">&rarr;</span></a>
+</article>
+<article class="card">
+<p class="kicker">Opinion <span class="dot">&middot;</span> First published on LinkedIn</p>
+<h3>The Most Expensive Education in Western Australia (And Why You’re Paying For It)</h3>
+<blockquote>&ldquo;Asking a prison guard to fix a traumatised child is like asking a waiter to perform a tracheotomy with a steak knife.&rdquo;</blockquote>
+<p class="meta">On children held in Unit 18 at Casuarina Prison.</p>
+<a class="read" href="/unit18/">Read in full <span aria-hidden="true">&rarr;</span></a>
+</article></div></section>
+
+</div></main>
+<footer id="contact"><div class="wrap">
+<h2>Contact</h2>
 <p>Email: <a href="mailto:charleestockden.au@gmail.com">charleestockden.au@gmail.com</a></p>
-<p>LinkedIn: <a href="https://www.linkedin.com/in/charleestockden" rel="noopener">linkedin.com/in/charleestockden</a></p>
-<p>Full portfolio: <a href="/charlee-stockden-portfolio.pdf" download>PDF</a> or <a href="/charlee-stockden-portfolio.html" download>single web file</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">linkedin.com/in/charleestockden</a></p>
+</div></footer>
 </div>
-</div></section>
-<footer class="small"><div class="wrap">Charlee Stockden &middot; Perth, Western Australia</div></footer>
 </body>
 </html>

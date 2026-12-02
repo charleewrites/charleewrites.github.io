@@ -65,31 +65,42 @@ footer a{text-decoration:none}
 .piece ul li{display:grid;gap:2px;padding:14px 0;border-bottom:1px solid #000}
 .prose ul{list-style:disc;padding-left:24px;border-top:0}
 .prose ul li{display:list-item;padding:0;border:0}
+details.fold>summary{list-style:none;display:flex;align-items:baseline;gap:16px;cursor:pointer;border:1px solid #000;padding:16px 20px}
+details.fold>summary::-webkit-details-marker{display:none}
+.fold-title{font-weight:700;font-size:clamp(22px,4vw,30px);line-height:1.15}
+.fold-mark{margin-left:auto;font-size:20px;transition:transform .2s}
+details.fold[open] .fold-mark{transform:rotate(180deg)}
+details.fold[open]>summary{margin-bottom:24px}
+details.fold>summary:focus-visible,.btn:focus-visible{outline:3px solid #000;outline-offset:3px}
+button.btn{font-family:var(--sans);cursor:pointer;line-height:1.65}
+.contact-details{display:flex;flex-direction:column;gap:10px;margin-top:22px;font-weight:600;font-size:17px}
+.contact-details[hidden]{display:none}
 </style></head>
 <body id="top">
 <header class="hero"><div class="wrap"><p class="eyebrow">Perth, Western Australia</p><h1>Charlee</h1><p class="role">Writer.</p><div class="btns"><a class="btn solid" href="#writing">Read my writing</a><a class="btn" href="#contact">Get in touch</a></div></div></header>
 <main>
-<section class="block" id="writing"><div class="wrap"><div class="sec-head"><span class="sec-num">01</span><h2>Selected writing</h2></div><div class="cards">
-<article class="card"><p class="kicker">Opinion &middot; First published on LinkedIn</p><h3><a href="/neighbour/">Dear Neighbour: Tell me when to call</a></h3><blockquote class="quote">&ldquo;Rage can be loud, but the moment it turns deadly is often quiet.&rdquo;</blockquote><a class="read" href="/neighbour/">Read in full &rarr;</a></article>
-<article class="card"><p class="kicker">Opinion &middot; First published on LinkedIn</p><h3><a href="/commissioner/">Dear Police Commissioner</a></h3><blockquote class="quote">&ldquo;I read the press releases. I read the policy documents. They are inspiring. Progressive.&rdquo;</blockquote><a class="read" href="/commissioner/">Read in full &rarr;</a></article>
-<article class="card"><p class="kicker">Opinion &middot; First published on LinkedIn</p><h3><a href="/isitworking/">16 Days in WA: Is it working?</a></h3><blockquote class="quote">&ldquo;This year marks ten years of 16 Days in WA, and ten years of asking every Western Australian to play their part.&rdquo;</blockquote><a class="read" href="/isitworking/">Read in full &rarr;</a></article>
-<article class="card"><p class="kicker">Opinion &middot; First published on LinkedIn</p><h3><a href="/unit18/">The Most Expensive Education in Western Australia (And Why You&rsquo;re Paying For It)</a></h3><blockquote class="quote">&ldquo;Asking a prison guard to fix a traumatised child is like asking a waiter to perform a tracheotomy with a steak knife.&rdquo;</blockquote><a class="read" href="/unit18/">Read in full &rarr;</a></article>
+<section class="block" id="writing"><div class="wrap"><div class="sec-head"><span class="sec-num">01</span><h2>Selected writing</h2></div><p class="sec-sub">Opinion pieces, first published on LinkedIn.</p><div class="cards">
+<article class="card"><h3><a href="/neighbour/">Dear Neighbour: Tell me when to call</a></h3><blockquote class="quote">&ldquo;Rage can be loud, but the moment it turns deadly is often quiet.&rdquo;</blockquote><a class="read" href="/neighbour/">Read in full &rarr;</a></article>
+<article class="card"><h3><a href="/commissioner/">Dear Police Commissioner</a></h3><blockquote class="quote">&ldquo;I read the press releases. I read the policy documents. They are inspiring. Progressive.&rdquo;</blockquote><a class="read" href="/commissioner/">Read in full &rarr;</a></article>
+<article class="card"><h3><a href="/isitworking/">16 Days in WA: Is it working?</a></h3><blockquote class="quote">&ldquo;This year marks ten years of 16 Days in WA, and ten years of asking every Western Australian to play their part.&rdquo;</blockquote><a class="read" href="/isitworking/">Read in full &rarr;</a></article>
+<article class="card"><h3><a href="/unit18/">The Most Expensive Education in Western Australia (And Why You&rsquo;re Paying For It)</a></h3><blockquote class="quote">&ldquo;Asking a prison guard to fix a traumatised child is like asking a waiter to perform a tracheotomy with a steak knife.&rdquo;</blockquote><a class="read" href="/unit18/">Read in full &rarr;</a></article>
 </div></div></section>
-<section class="block" id="submissions"><div class="wrap"><div class="sec-head"><span class="sec-num">02</span><h2>Submissions and analysis</h2></div><p class="sec-sub">Formal, evidence-based writing for government reviews and consultations.</p><ul class="list">
+<section class="block" id="submissions"><div class="wrap"><div class="sec-head"><span class="sec-num">02</span><h2>Evidence and analysis</h2></div><p class="sec-sub">Formal writing for government reviews, legal matters and community research.</p><ul class="list">
 <li><h3><a href="/nsw/">NSW statutory review of the 2024 ADVO and SDAPO reforms</a></h3><p>Lead author, for Domestic Violence Advocacy Australia. Lodged with the NSW Department of Communities and Justice, 2026.</p><a class="read" href="/nsw/">Read in full &rarr;</a></li>
 <li><h3><a href="https://domesticviolenceadvocacyaustralia.org/wp-content/uploads/2026/09/DVAA-Submission-into-the-action-plan-to-End-Violence-1.pdf" target="_blank" rel="noopener">Second Action Plan to End Violence against Women and Children</a></h3><p>Co-author, for Domestic Violence Advocacy Australia. Department of Social Services consultation, July 2026. My sections: the Introduction, Recommendation 2, and Discussion Parts A and B.</p><a class="read" href="https://domesticviolenceadvocacyaustralia.org/wp-content/uploads/2026/09/DVAA-Submission-into-the-action-plan-to-End-Violence-1.pdf" target="_blank" rel="noopener">Read in full (PDF) &rarr;</a></li>
 <li><h3><a href="/nsw-individual/">Individual submission to the NSW statutory review of the 2024 ADVO and SDAPO reforms</a></h3><p>Written as an individual for the NSW Department of Communities and Justice, 2026.</p><a class="read" href="/nsw-individual/">Read in full &rarr;</a></li>
 <li><h3><a href="https://forms.gle/nEL8oWrwjZ3yxUmB6" target="_blank" rel="noopener">Lived experience survey: domestic violence orders and breaches</a></h3><p>Survey design, prepared for Domestic Violence Advocacy Australia. A national survey with a safety check, an age check, support routing and plain-language terms for every state.</p><a class="read" href="https://forms.gle/nEL8oWrwjZ3yxUmB6" target="_blank" rel="noopener">Open the survey &rarr;</a></li>
 <li><h3><a href="/medico/">Critique of an independent medical examination</a></h3><p>Evidence review. Written for a claimant&rsquo;s lawyer in a workers&rsquo; compensation matter, de-identified.</p><a class="read" href="/medico/">Read in full &rarr;</a></li>
 </ul></div></section>
-<section class="block" id="record"><div class="wrap"><div class="sec-head"><span class="sec-num">03</span><h2>Roles and submissions</h2></div><ul class="track">
+<section class="block" id="record"><div class="wrap"><details class="fold"><summary><span class="sec-num">03</span><span class="fold-title">Experience</span><span class="fold-mark" aria-hidden="true">&#9662;</span></summary><ul class="track">
 <li><strong>Advocacy &amp; Policy Director</strong><span>Domestic Violence Advocacy Australia, October 2026 to present</span></li>
 <li><strong>Policy and Submissions Lead</strong><span>Domestic Violence Advocacy Australia, July 2026 to present</span></li>
-<li><strong>Lead author</strong><span>Domestic Violence Advocacy Australia submission to the NSW statutory review of the 2024 ADVO and SDAPO reforms, 2026</span></li>
-<li><strong>Co-author</strong><span>Domestic Violence Advocacy Australia submission to the Second Action Plan to End Violence against Women and Children, 2026</span></li>
-<li><strong>Submission accepted</strong><span>House of Representatives Standing Committee on Social Policy and Legal Affairs, 2026 (confidential)</span></li>
-<li><strong>Submission accepted</strong><span>NSW Department of Communities and Justice, statutory review of the 2024 ADVO and SDAPO reforms, individual submission, 2026</span></li>
-</ul></div></section>
-</main><section id="contact"><div class="wrap"><h2>Contact</h2><p class="lede">I&rsquo;m open to commissions and collaborations. Email me at <a href="mailto:charleestockden.au@gmail.com">charleestockden.au@gmail.com</a></p><div class="btns"><a class="btn solid" href="mailto:charleestockden.au@gmail.com">Email me</a><a class="plain" href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
-<footer><div class="wrap"><span>&copy; 2026 Charlee</span><span><a href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="mailto:charleestockden.au@gmail.com">Email</a></span></div></footer>
+<li><strong>Lead author</strong><span>Domestic Violence Advocacy Australia, NSW statutory review of the 2024 ADVO and SDAPO reforms, 2026</span></li>
+<li><strong>Co-author</strong><span>Domestic Violence Advocacy Australia, Second Action Plan to End Violence against Women and Children, 2026</span></li>
+<li><strong>Accepted</strong><span>NSW Department of Communities and Justice, statutory review of the 2024 ADVO and SDAPO reforms, as an individual, 2026</span></li>
+<li><strong>Accepted</strong><span>House of Representatives Standing Committee on Social Policy and Legal Affairs, 2026 (confidential)</span></li>
+</ul></details></div></section>
+</main><section id="contact"><div class="wrap"><p class="lede">Commissions, collaborations and editorial enquiries welcome.</p><div class="btns"><button type="button" class="btn solid" id="contact-btn" aria-expanded="false" aria-controls="contact-details">Contact</button></div><div id="contact-details" class="contact-details" hidden><a href="mailto:charleestockden.au@gmail.com">charleestockden.au@gmail.com</a><a href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
+<footer><div class="wrap"><span>&copy; 2026 Charlee</span></div></footer>
+<script>(function(){var b=document.getElementById('contact-btn'),d=document.getElementById('contact-details');if(b&&d){b.addEventListener('click',function(){var o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');});}})();</script>
 </body></html>

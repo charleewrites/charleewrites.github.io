@@ -65,6 +65,16 @@ footer a{text-decoration:none}
 .piece ul li{display:grid;gap:2px;padding:14px 0;border-bottom:1px solid #000}
 .prose ul{list-style:disc;padding-left:24px;border-top:0}
 .prose ul li{display:list-item;padding:0;border:0}
+details.fold>summary{list-style:none;display:flex;align-items:baseline;gap:16px;cursor:pointer;border:1px solid #000;padding:16px 20px}
+details.fold>summary::-webkit-details-marker{display:none}
+.fold-title{font-weight:700;font-size:clamp(22px,4vw,30px);line-height:1.15}
+.fold-mark{margin-left:auto;font-size:20px;transition:transform .2s}
+details.fold[open] .fold-mark{transform:rotate(180deg)}
+details.fold[open]>summary{margin-bottom:24px}
+details.fold>summary:focus-visible,.btn:focus-visible{outline:3px solid #000;outline-offset:3px}
+button.btn{font-family:var(--sans);cursor:pointer;line-height:1.65}
+.contact-details{display:flex;flex-direction:column;gap:10px;margin-top:22px;font-weight:600;font-size:17px}
+.contact-details[hidden]{display:none}
 </style></head>
 <body id="top">
 <article class="piece" id="nsw">
@@ -245,6 +255,7 @@ footer a{text-decoration:none}
 <p>Sheed, A., Brandt, C., &amp; McEwan, T. E. (2026). The relationship between stalking, homicide, and coercive control in an Australian population. <em>Homicide Studies, 30</em>(4), 387–413. <a href="https://doi.org/10.1177/10887679241268032">https://doi.org/10.1177/10887679241268032</a></p>
 </div>
 
-</article><section id="contact"><div class="wrap"><h2>Contact</h2><p class="lede">I&rsquo;m open to commissions and collaborations. Email me at <a href="mailto:charleestockden.au@gmail.com">charleestockden.au@gmail.com</a></p><div class="btns"><a class="btn solid" href="mailto:charleestockden.au@gmail.com">Email me</a><a class="plain" href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
-<footer><div class="wrap"><span>&copy; 2026 Charlee</span><span><a href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="mailto:charleestockden.au@gmail.com">Email</a></span></div></footer>
+</article><section id="contact"><div class="wrap"><p class="lede">Commissions, collaborations and editorial enquiries welcome.</p><div class="btns"><button type="button" class="btn solid" id="contact-btn" aria-expanded="false" aria-controls="contact-details">Contact</button></div><div id="contact-details" class="contact-details" hidden><a href="mailto:charleestockden.au@gmail.com">charleestockden.au@gmail.com</a><a href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
+<footer><div class="wrap"><span>&copy; 2026 Charlee</span></div></footer>
+<script>(function(){var b=document.getElementById('contact-btn'),d=document.getElementById('contact-details');if(b&&d){b.addEventListener('click',function(){var o=d.hidden;d.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');});}})();</script>
 </body></html>

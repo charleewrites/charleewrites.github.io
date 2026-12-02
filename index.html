@@ -1,264 +1,95 @@
 <!DOCTYPE html>
-<html lang="en-AU">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Charlee | Writer</title>
-<meta name="description" content="Charlee is a writer in Perth, Western Australia. Opinion, open letters and creative nonfiction on justice, institutions and accountability.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<style>
-:root{
-  --ink:#141310; --paper:#fdfcf9; --muted:#6b6960; --line:#e2dfd6;
-  --wash:#f5f3ec; --accent:#8a2a1c; --serif:'IBM Plex Serif',Georgia,serif;
-  --sans:'Archivo',system-ui,-apple-system,sans-serif;
-}
-*{box-sizing:border-box} html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-text-size-adjust:100%}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-
-/* Hero */
-header.hero{background:var(--ink);color:#fff;padding:88px 0 80px}
-.hero .eyebrow{font-size:15px;color:#a8a598;margin:0 0 20px}
-.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(44px,9vw,96px);line-height:.98;margin:0 0 8px;letter-spacing:-.02em}
-.hero .role{font-family:var(--serif);font-style:italic;font-size:clamp(20px,3vw,28px);color:var(--accent);margin:14px 0 30px;font-weight:400}
-.hero .lede{font-family:var(--serif);font-size:clamp(18px,2.4vw,22px);line-height:1.55;color:#d8d5ca;max-width:680px;margin:0 0 36px}
-.hero .lede strong{color:#fff;font-weight:500}
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Charlee | Writer</title><meta name="description" content="Charlee is a writer in Perth, Western Australia. Opinion pieces and creative nonfiction on justice, institutions and accountability."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet"><style>
+:root{--serif:'IBM Plex Serif',Georgia,serif;--sans:'Archivo',Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#000;font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-text-size-adjust:100%}
+a{color:#000}
+.wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+header.hero{padding:72px 0 56px;border-bottom:1px solid #000}
+header.hero .wrap{border-left:6px solid #000;padding-left:26px;margin-left:max(22px,calc((100% - 1000px)/2));max-width:none}
+.eyebrow{margin:0 0 18px;font-size:15px}
+.hero h1{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(48px,10vw,96px);line-height:1;margin:0}
+.hero .role{font-weight:700;font-size:clamp(20px,3vw,26px);margin:18px 0 32px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:13px 24px;border-radius:2px;font-size:15px;font-weight:600;text-decoration:none;letter-spacing:.01em}
-.btn.solid{background:var(--accent);color:#fff}
-.btn.ghost{border:1px solid #55534a;color:#fff}
-.btn.ghost:hover{border-color:#fff}
-
-/* Manifesto / about */
-.manifesto{padding:80px 0 64px;border-bottom:1px solid var(--line)}
-.manifesto p{font-family:var(--serif);font-size:clamp(22px,3.4vw,32px);line-height:1.4;max-width:880px;margin:0 0 28px}
-.manifesto p .hl{box-shadow:inset 0 -0.35em 0 #e2dfd6}
-.manifesto p.small{font-family:var(--sans);font-size:15px;line-height:1.7;color:var(--muted);max-width:640px;margin:0}
-
-/* Section headers */
-.sec-head{display:flex;align-items:baseline;gap:18px;margin:0 0 8px}
-.sec-num{font-family:var(--serif);font-size:15px;color:var(--accent);font-style:italic}
-.sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,5vw,44px);margin:0;letter-spacing:-.01em}
-.sec-sub{font-size:15px;color:var(--muted);max-width:640px;margin:0 0 34px}
-
-/* Featured writing */
-#writing{padding:72px 0 72px}
-.feature{display:grid;grid-template-columns:1fr;gap:28px;padding:44px 0;border-top:3px solid var(--ink)}
-.feature:first-of-type{border-top-width:3px}
-@media(min-width:860px){.feature{grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}}
-.feature h3{font-family:var(--serif);font-weight:600;font-size:clamp(24px,3.4vw,32px);line-height:1.18;margin:0 0 14px;letter-spacing:-.01em}
-.feature h3 a{text-decoration:none}
-.feature h3 a:hover{color:var(--accent)}
-.feature .quote{font-family:var(--serif);font-size:clamp(19px,2.6vw,23px);line-height:1.45;color:var(--ink);border-left:3px solid var(--accent);padding-left:20px;margin:0 0 20px}
-.feature .meta{font-size:14px;color:var(--muted);margin:0 0 20px}
-.read{font-size:15px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:3px}
-.read:hover{color:var(--accent)}
-.kicker{font-size:13px;color:var(--muted);margin:0 0 12px}
-.kicker em{color:var(--accent);font-style:normal}
-
-/* Smaller writing list */
-.more-writing{padding:8px 0 72px}
-.more-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
-.more-list li{border-bottom:1px solid var(--line)}
-.more-list a{display:grid;grid-template-columns:1fr;gap:4px;padding:22px 0;text-decoration:none}
-@media(min-width:860px){.more-list a{grid-template-columns:1fr 1fr 120px;gap:24px;align-items:baseline}}
-.more-list a:hover h4{color:var(--accent)}
-.more-list h4{font-family:var(--serif);font-weight:600;font-size:20px;margin:0;transition:color .15s}
-.more-list p{margin:0;font-size:14px;color:var(--muted)}
-.more-list .kind{font-size:13px;color:var(--muted)}
-@media(max-width:859px){.more-list .kind{order:-1}}
-
-/* Capability section */
-#evidence{background:var(--ink);color:#e8e6dc;padding:80px 0 84px}
-#evidence .sec-num{color:#e88b7a}
-#evidence .sec-head h2{color:#fff}
-#evidence .sec-sub{color:#a8a598}
-.cap{display:grid;grid-template-columns:1fr;gap:1px;background:#3a382f;border:1px solid #3a382f}
-@media(min-width:860px){.cap{grid-template-columns:repeat(2,1fr)}}
-.cap article{background:var(--ink);padding:32px 28px}
-.cap h3{font-family:var(--serif);font-weight:500;font-size:21px;line-height:1.3;color:#fff;margin:0 0 10px}
-.cap h3 a{color:#fff;text-decoration:none}
-.cap h3 a:hover{color:#e88b7a}
-.cap p{font-size:14.5px;color:#b5b2a6;margin:0 0 16px}
-.cap .quote{font-family:var(--serif);font-style:italic;font-size:16px;color:#d8d5ca;margin:0 0 16px;border-left:2px solid #e88b7a;padding-left:14px}
-.cap .read{color:#fff;border-bottom-color:#e88b7a}
-.cap .read:hover{color:#e88b7a}
-.evidence-note{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.55;color:#d8d5ca;max-width:720px;margin:40px 0 0}
-
-/* Track record */
-#record{padding:72px 0}
-#record .label{font-size:14px;color:var(--muted);margin:0 0 20px}
-.track{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
-.track li{display:grid;grid-template-columns:1fr;gap:2px;padding:16px 0;border-bottom:1px solid var(--line)}
-@media(min-width:760px){.track li{grid-template-columns:340px 1fr;gap:24px}}
-.track strong{font-weight:600}
-.track span{color:var(--muted);font-size:15px}
-
-/* Contact */
-#contact{background:var(--accent);color:#fff;padding:88px 0}
-#contact h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,6vw,58px);line-height:1.05;margin:0 0 20px;letter-spacing:-.01em;max-width:800px}
-#contact p.lede{font-family:var(--serif);font-size:clamp(17px,2.2vw,20px);line-height:1.5;max-width:640px;margin:0 0 36px;color:#e8e6dc}
-#contact a.btn{background:#fff;color:var(--accent);margin-right:12px}
-#contact a.plain{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:4px;font-size:15px}
-#contact .fine{margin-top:32px;font-size:14px;color:#e88b7a}
-
-footer{background:var(--ink);color:#a8a598;padding:28px 0;font-size:13.5px}
+.btn{display:inline-block;padding:13px 24px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid #000}
+.btn.solid{background:#000;color:#fff}
+section.block{padding:64px 0;border-bottom:1px solid #000}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin:0 0 28px}
+.sec-num{font-family:var(--serif);font-style:italic;font-size:15px}
+.sec-head h2{font-weight:700;font-size:clamp(26px,5vw,38px);margin:0;line-height:1.15}
+.sec-sub{margin:-14px 0 28px;font-size:15px}
+.cards{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:780px){.cards{grid-template-columns:1fr 1fr}}
+.card{border:1px solid #000;padding:26px;display:flex;flex-direction:column}
+.kicker{font-size:13px;margin:0 0 12px}
+.card h3{font-family:var(--serif);font-weight:500;font-size:clamp(21px,2.6vw,26px);line-height:1.25;margin:0 0 16px}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.card .quote{margin:0 0 20px;padding-left:16px;border-left:2px solid #000;font-family:var(--serif);font-size:17px;line-height:1.5}
+.read{margin-top:auto;align-self:flex-start;font-weight:600;font-size:15px;text-decoration:none;border-bottom:1px solid #000;padding-bottom:2px}
+ul.list{list-style:none;margin:0;padding:0;border-top:1px solid #000}
+ul.list li{border-bottom:1px solid #000;padding:20px 0;display:grid;grid-template-columns:1fr;gap:6px}
+@media(min-width:780px){ul.list li{grid-template-columns:1.4fr 1fr auto;gap:24px;align-items:baseline}}
+ul.list h3{font-family:var(--serif);font-weight:500;font-size:19px;line-height:1.3;margin:0}
+ul.list h3 a{text-decoration:none}
+ul.list h3 a:hover{text-decoration:underline}
+ul.list p{margin:0;font-size:14.5px}
+ul.list .read{margin:0;white-space:nowrap}
+ul.track{list-style:none;margin:0;padding:0;border-top:1px solid #000}
+ul.track li{display:grid;grid-template-columns:1fr;gap:2px;padding:16px 0;border-bottom:1px solid #000}
+@media(min-width:780px){ul.track li{grid-template-columns:300px 1fr;gap:24px}}
+ul.track strong{font-weight:700}
+#contact{padding:64px 0;border-top:3px solid #000}
+#contact h2{font-weight:700;font-size:clamp(30px,6vw,48px);line-height:1.1;margin:0 0 18px}
+#contact p.lede{font-family:var(--serif);font-size:clamp(17px,2.2vw,20px);line-height:1.55;max-width:640px;margin:0 0 28px}
+#contact .btns .plain{align-self:center;font-weight:600;font-size:15px}
+footer{border-top:1px solid #000;padding:24px 0;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
-footer a{color:#d8d5ca;text-decoration:none}
-footer a:hover{color:#fff}
-#analysis{padding:72px 0}
-.about-note{font-family:var(--sans);font-size:15px;line-height:1.7;color:var(--muted);max-width:640px;margin:0}
-section.dark{background:var(--ink);color:#e8e6dc}
-section.dark .sec-num{color:#e88b7a}
-section.dark .sec-head h2{color:#fff}
-section.dark .sec-sub{color:#a8a598}
-section.dark .feature{border-top-color:#e8e6dc}
-section.dark .feature h3 a{color:#fff}
-section.dark .feature .quote{color:#e8e6dc;border-left-color:#e88b7a}
-section.dark .feature .meta,section.dark .kicker{color:#a8a598}
-section.dark .kicker em{color:#e88b7a}
-section.dark .read{color:#fff;border-bottom-color:#e88b7a}
-#more.dark .wrap{padding-bottom:72px}
-#evidence.light{background:var(--paper);color:var(--ink)}
-#evidence.light .sec-num{color:var(--accent)}
-#evidence.light .sec-head h2{color:var(--ink)}
-#evidence.light .sec-sub{color:var(--muted)}
-#evidence.light .cap{background:var(--line);border-color:var(--line)}
-#evidence.light .cap article{background:var(--paper)}
-#evidence.light .cap h3 a{color:var(--ink)}
-#evidence.light .cap p{color:var(--muted)}
-#evidence.light .cap .quote{color:var(--ink);border-left-color:var(--accent)}
-#evidence.light .cap .read{color:var(--ink);border-bottom-color:var(--accent)}
-
-.hero h1,.sec-head h2,.feature h3,#contact h2{font-family:'Archivo',Arial,sans-serif!important;font-weight:800!important;letter-spacing:-.02em}
-.hero .role{font-family:'IBM Plex Serif',Georgia,serif!important;font-style:italic;color:var(--accent)!important;margin-bottom:34px!important}
-</style>
-</head>
-<body>
-
-<header class="hero"><div class="wrap">
-<p class="eyebrow">Perth, Western Australia</p>
-<h1>Charlee</h1>
-<p class="role">Writer.</p>
-<div class="btns">
-  <a class="btn solid" href="#writing">Read my writing</a>
-  <a class="btn ghost" href="#contact">Get in touch</a>
-</div>
-</div></header>
-
+footer a{text-decoration:none}
+.piece{display:block;max-width:760px;margin:0 auto;padding:40px 22px 56px}
+.piece h1{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(28px,5vw,40px);line-height:1.2;margin:0 0 28px}
+.piece .kicker{margin:0 0 12px}
+.piece .dot{padding:0 4px}
+.back{display:inline-block;font-size:15px;font-weight:600;text-decoration:none;margin-bottom:28px;border-bottom:1px solid #000}
+.prose{font-family:var(--serif);font-size:18px;line-height:1.7}
+.prose h2{font-family:var(--sans);font-size:20px;font-weight:700;margin:40px 0 12px}
+.prose h3{font-family:var(--sans);font-size:17px;font-weight:700;margin:28px 0 8px}
+.prose blockquote{margin:20px 0;padding-left:18px;border-left:2px solid #000}
+.prose hr{border:0;border-top:1px solid #000;margin:28px 0}
+.prose table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:15px;line-height:1.5;margin:20px 0;display:block;overflow-x:auto}
+.prose th,.prose td{border:1px solid #000;padding:10px 12px;text-align:left;vertical-align:top}
+.prose th{font-weight:700}
+.prose li{margin:4px 0}
+.piece .label{font-weight:700;margin:0 0 12px}
+.piece ul{padding-left:0;list-style:none;border-top:1px solid #000}
+.piece ul li{display:grid;gap:2px;padding:14px 0;border-bottom:1px solid #000}
+.prose ul{list-style:disc;padding-left:24px;border-top:0}
+.prose ul li{display:list-item;padding:0;border:0}
+</style></head>
+<body id="top">
+<header class="hero"><div class="wrap"><p class="eyebrow">Perth, Western Australia</p><h1>Charlee</h1><p class="role">Writer.</p><div class="btns"><a class="btn solid" href="#writing">Read my writing</a><a class="btn" href="#contact">Get in touch</a></div></div></header>
 <main>
-<section id="writing"><div class="wrap">
-<div class="sec-head"><span class="sec-num">01</span><h2>Writing</h2></div>
-<article class="feature">
-  <div>
-    <p class="kicker">Open letter <span style="padding:0 6px">&middot;</span> <em>First published on LinkedIn</em></p>
-    <h3><a href="/neighbour/">Dear Neighbour: Tell me when to call</a></h3>
-    <blockquote class="quote">&ldquo;Rage can be loud, but the moment it turns deadly is often quiet.&rdquo;</blockquote>
-    <a class="read" href="/neighbour/">Read in full &rarr;</a>
-  </div>
-</article>
-
-<article class="feature">
-  <div>
-    <p class="kicker">Open letter <span style="padding:0 6px">&middot;</span> <em>First published on LinkedIn</em></p>
-    <h3><a href="/commissioner/">Dear Police Commissioner</a></h3>
-    <blockquote class="quote">&ldquo;I read the press releases. I read the policy documents. They are inspiring. Progressive.&rdquo;</blockquote>
-    <a class="read" href="/commissioner/">Read in full &rarr;</a>
-  </div>
-</article>
-
-<article class="feature">
-  <div>
-    <p class="kicker">Opinion <span style="padding:0 6px">&middot;</span> <em>First published on LinkedIn</em></p>
-    <h3><a href="/isitworking/">16 Days in WA: Is it working?</a></h3>
-    <blockquote class="quote">&ldquo;This year marks ten years of 16 Days in WA, and ten years of asking every Western Australian to play their part.&rdquo;</blockquote>
-    <a class="read" href="/isitworking/">Read in full &rarr;</a>
-  </div>
-</article>
-<article class="feature">
-  <div>
-    <p class="kicker">Opinion <span style="padding:0 6px">&middot;</span> <em>First published on LinkedIn</em></p>
-    <h3><a href="/unit18/">The Most Expensive Education in Western Australia (And Why You&rsquo;re Paying For It)</a></h3>
-    <p class="meta">On children held in Unit 18 at Casuarina Prison.</p>
-    <blockquote class="quote">&ldquo;Asking a prison guard to fix a traumatised child is like asking a waiter to perform a tracheotomy with a steak knife.&rdquo;</blockquote>
-    <a class="read" href="/unit18/">Read in full &rarr;</a>
-  </div>
-</article>
-</div></section>
-
-
-
-<section id="evidence"><div class="wrap">
-<div class="sec-head"><span class="sec-num">02</span><h2>Submissions</h2></div>
-<p class="sec-sub">Formal, evidence-based writing for government reviews and consultations.</p>
-<div class="cap">
-<article>
-  <h3><a href="/nsw/">NSW statutory review of the 2024 ADVO and SDAPO reforms</a></h3>
-  <p class="quote">&ldquo;There is a gap between the protection the law provides and the protection it delivers.&rdquo;</p>
-  <p>Lead author, for Domestic Violence Advocacy Australia. Lodged with the NSW Department of Communities and Justice, 2026.</p>
-  <a class="read" href="/nsw/">Read in full &rarr;</a>
-</article>
-
-<article>
-  <h3><a href="https://domesticviolenceadvocacyaustralia.org/wp-content/uploads/2026/09/DVAA-Submission-into-the-action-plan-to-End-Violence-1.pdf" target="_blank" rel="noopener">Second Action Plan to End Violence against Women and Children</a></h3>
-  <p class="quote">&ldquo;An idea cannot receive support without evidence, but it cannot produce evidence without support.&rdquo;</p>
-  <p>Co-author, for Domestic Violence Advocacy Australia. Department of Social Services consultation, July 2026. My sections: the Introduction, Recommendation 2, and Discussion Parts A and B.</p>
-  <a class="read" href="https://domesticviolenceadvocacyaustralia.org/wp-content/uploads/2026/09/DVAA-Submission-into-the-action-plan-to-End-Violence-1.pdf" target="_blank" rel="noopener">Read in full (PDF) &rarr;</a>
-</article>
-
-<article>
-  <h3><a href="/nsw-individual/">Individual submission to the NSW statutory review of the 2024 ADVO and SDAPO reforms</a></h3>
-  <p class="quote">&ldquo;A report of stalking should be treated as credible information about risk, and not as a reaction to a victim&rsquo;s history.&rdquo;</p>
-  <p>Written as an individual for the NSW Department of Communities and Justice, 2026.</p>
-  <a class="read" href="/nsw-individual/">Read in full &rarr;</a>
-</article>
-
-<article>
-  <h3><a href="https://forms.gle/nEL8oWrwjZ3yxUmB6" target="_blank" rel="noopener">Lived experience survey: domestic violence orders and breaches</a></h3>
-  <p class="quote">&ldquo;Are you safe to read and respond to this questionnaire?&rdquo;</p>
-  <p>Survey design, prepared for Domestic Violence Advocacy Australia. A national survey with a safety check, an age check, support routing and plain-language terms for every state.</p>
-  <a class="read" href="https://forms.gle/nEL8oWrwjZ3yxUmB6" target="_blank" rel="noopener">Open the survey &rarr;</a>
-</article>
-
-</div>
-</div></section>
-
-
-
-<section id="analysis"><div class="wrap">
-<div class="sec-head"><span class="sec-num">03</span><h2>Advocacy and analysis</h2></div>
-<p class="sec-sub">Independent work, de-identified.</p>
-<article class="feature">
-  <div>
-    <p class="kicker">Evidence review</p>
-    <h3><a href="/medico/">Critique of an independent medical examination</a></h3>
-    <p class="meta">Written for a claimant&rsquo;s lawyer in a workers&rsquo; compensation matter.</p>
-    <blockquote class="quote">&ldquo;The difficulty with this report is not merely that it reaches an unfavourable opinion.&rdquo;</blockquote>
-    <a class="read" href="/medico/">Read in full &rarr;</a>
-  </div>
-</article>
-
-
-</div></section>
-</main>
-
-<section id="contact"><div class="wrap">
-<h2>Contact</h2>
-<p class="lede">I&rsquo;m open to commissions and collaborations. Email me at <a href="mailto:charleestockden.au@gmail.com" style="color:#fff">charleestockden.au@gmail.com</a></p>
-<div class="btns">
-  <a class="btn" href="mailto:charleestockden.au@gmail.com">Email me</a>
-  <a class="plain" href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">LinkedIn</a>
-  <a class="plain" href="/resume/">Resume</a>
-</div>
-</div></section>
-
-<footer><div class="wrap">
-<span>&copy; 2026 Charlee</span>
-<span><a href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="mailto:charleestockden.au@gmail.com">Email</a> &nbsp;&middot;&nbsp; <a href="/resume/">Resume</a></span>
-</div></footer>
-
-</body>
-</html>
+<section class="block" id="writing"><div class="wrap"><div class="sec-head"><span class="sec-num">01</span><h2>Selected writing</h2></div><div class="cards">
+<article class="card"><p class="kicker">Opinion &middot; First published on LinkedIn</p><h3><a href="/neighbour/">Dear Neighbour: Tell me when to call</a></h3><blockquote class="quote">&ldquo;Rage can be loud, but the moment it turns deadly is often quiet.&rdquo;</blockquote><a class="read" href="/neighbour/">Read in full &rarr;</a></article>
+<article class="card"><p class="kicker">Opinion &middot; First published on LinkedIn</p><h3><a href="/commissioner/">Dear Police Commissioner</a></h3><blockquote class="quote">&ldquo;I read the press releases. I read the policy documents. They are inspiring. Progressive.&rdquo;</blockquote><a class="read" href="/commissioner/">Read in full &rarr;</a></article>
+<article class="card"><p class="kicker">Opinion &middot; First published on LinkedIn</p><h3><a href="/isitworking/">16 Days in WA: Is it working?</a></h3><blockquote class="quote">&ldquo;This year marks ten years of 16 Days in WA, and ten years of asking every Western Australian to play their part.&rdquo;</blockquote><a class="read" href="/isitworking/">Read in full &rarr;</a></article>
+<article class="card"><p class="kicker">Opinion &middot; First published on LinkedIn</p><h3><a href="/unit18/">The Most Expensive Education in Western Australia (And Why You&rsquo;re Paying For It)</a></h3><blockquote class="quote">&ldquo;Asking a prison guard to fix a traumatised child is like asking a waiter to perform a tracheotomy with a steak knife.&rdquo;</blockquote><a class="read" href="/unit18/">Read in full &rarr;</a></article>
+</div></div></section>
+<section class="block" id="submissions"><div class="wrap"><div class="sec-head"><span class="sec-num">02</span><h2>Submissions and analysis</h2></div><p class="sec-sub">Formal, evidence-based writing for government reviews and consultations.</p><ul class="list">
+<li><h3><a href="/nsw/">NSW statutory review of the 2024 ADVO and SDAPO reforms</a></h3><p>Lead author, for Domestic Violence Advocacy Australia. Lodged with the NSW Department of Communities and Justice, 2026.</p><a class="read" href="/nsw/">Read in full &rarr;</a></li>
+<li><h3><a href="https://domesticviolenceadvocacyaustralia.org/wp-content/uploads/2026/09/DVAA-Submission-into-the-action-plan-to-End-Violence-1.pdf" target="_blank" rel="noopener">Second Action Plan to End Violence against Women and Children</a></h3><p>Co-author, for Domestic Violence Advocacy Australia. Department of Social Services consultation, July 2026. My sections: the Introduction, Recommendation 2, and Discussion Parts A and B.</p><a class="read" href="https://domesticviolenceadvocacyaustralia.org/wp-content/uploads/2026/09/DVAA-Submission-into-the-action-plan-to-End-Violence-1.pdf" target="_blank" rel="noopener">Read in full (PDF) &rarr;</a></li>
+<li><h3><a href="/nsw-individual/">Individual submission to the NSW statutory review of the 2024 ADVO and SDAPO reforms</a></h3><p>Written as an individual for the NSW Department of Communities and Justice, 2026.</p><a class="read" href="/nsw-individual/">Read in full &rarr;</a></li>
+<li><h3><a href="https://forms.gle/nEL8oWrwjZ3yxUmB6" target="_blank" rel="noopener">Lived experience survey: domestic violence orders and breaches</a></h3><p>Survey design, prepared for Domestic Violence Advocacy Australia. A national survey with a safety check, an age check, support routing and plain-language terms for every state.</p><a class="read" href="https://forms.gle/nEL8oWrwjZ3yxUmB6" target="_blank" rel="noopener">Open the survey &rarr;</a></li>
+<li><h3><a href="/medico/">Critique of an independent medical examination</a></h3><p>Evidence review. Written for a claimant&rsquo;s lawyer in a workers&rsquo; compensation matter, de-identified.</p><a class="read" href="/medico/">Read in full &rarr;</a></li>
+</ul></div></section>
+<section class="block" id="record"><div class="wrap"><div class="sec-head"><span class="sec-num">03</span><h2>Roles and submissions</h2></div><ul class="track">
+<li><strong>Advocacy &amp; Policy Director</strong><span>Domestic Violence Advocacy Australia, October 2026 to present</span></li>
+<li><strong>Policy and Submissions Lead</strong><span>Domestic Violence Advocacy Australia, July 2026 to present</span></li>
+<li><strong>Lead author</strong><span>Domestic Violence Advocacy Australia submission to the NSW statutory review of the 2024 ADVO and SDAPO reforms, 2026</span></li>
+<li><strong>Co-author</strong><span>Domestic Violence Advocacy Australia submission to the Second Action Plan to End Violence against Women and Children, 2026</span></li>
+<li><strong>Submission accepted</strong><span>House of Representatives Standing Committee on Social Policy and Legal Affairs, 2026 (confidential)</span></li>
+<li><strong>Submission accepted</strong><span>NSW Department of Communities and Justice, statutory review of the 2024 ADVO and SDAPO reforms, individual submission, 2026</span></li>
+</ul></div></section>
+</main><section id="contact"><div class="wrap"><h2>Contact</h2><p class="lede">I&rsquo;m open to commissions and collaborations. Email me at <a href="mailto:charleestockden.au@gmail.com">charleestockden.au@gmail.com</a></p><div class="btns"><a class="btn solid" href="mailto:charleestockden.au@gmail.com">Email me</a><a class="plain" href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">LinkedIn</a></div></div></section>
+<footer><div class="wrap"><span>&copy; 2026 Charlee</span><span><a href="https://www.linkedin.com/in/charleestockden" target="_blank" rel="noopener">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="mailto:charleestockden.au@gmail.com">Email</a></span></div></footer>
+</body></html>
